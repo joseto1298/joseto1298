@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hola, soy José Tomás 👋
 
-<!--
-**joseto1298/joseto1298** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Automation & Software Architect** | PLC, Power Automate, Klipper, Python
 
-Here are some ideas to get you started:
+Automatizo procesos, diseño software y conecto sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔧 Automatización industrial: Siemens S7, TIA Portal, Omron, SCADA
+- 💻 Software: Python, JavaScript, PHP, Odoo
+- ⚡ Power Automate & Microsoft 365
+- 🖨️ Ecosistema Klipper & 3D Printing
+
+### Proyectos destacados
+
+| Proyecto | Descripción |
+|----------|-------------|
+| [Klipper-PLR-Resume](https://github.com/joseto1298/Klipper-PLR-Resume) | Recuperación automática de impresiones 3D |
+| [PID-Nivel-Tanque-S7-1500](https://github.com/joseto1298/PID-Nivel-Tanque-S7-1500-FactoryIO) | Control PID industrial con Siemens |
+| [Spoolman-Odoo](https://github.com/joseto1298/Integrating-Spoolman-inventory-into-Odoo) | Módulo Odoo para inventario de filamentos |
+| [klipper_spool_tracker](https://github.com/joseto1298/klipper_spool_tracker) | Tracker de filamento en tiempo real |
+
+### Enlaces
+- 🌐 [Portfolio](https://joseto1298.github.io/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/-josetomas)
