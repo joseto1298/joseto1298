@@ -1,6 +1,6 @@
 ### Hola, soy José Tomás 👋
 
-**Automation & Software Architect** | PLC, Power Automate, Klipper, Python
+**Automation & Software Architect** | PLC, Klipper, Python
 
 Automatizo procesos, diseño software y conecto sistemas.
 
