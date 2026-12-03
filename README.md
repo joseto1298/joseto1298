@@ -10,7 +10,7 @@ AI & Automation Architect · Building intelligent software, industrial automatio
 
 <br>
 
-[![Email](https://img.shields.io/badge/Email-jtomas1298%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jtomas1298@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-joseto1298-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joseto1298) [![LinkedIn](https://img.shields.io/badge/LinkedIn-josetomas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/-josetomas) [![Portfolio](https://img.shields.io/badge/Portfolio-joseto1298.github.io-2da44e?style=for-the-badge&logo=githubpages&logoColor=white)](https://joseto1298.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-joseto1298-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joseto1298) [![LinkedIn](https://img.shields.io/badge/LinkedIn-josetomas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/-josetomas) [![Portfolio](https://img.shields.io/badge/Portfolio-joseto1298.github.io-2da44e?style=for-the-badge&logo=githubpages&logoColor=white)](https://joseto1298.github.io/)
 
 </div>
 
@@ -47,7 +47,6 @@ Diseño y automatizo sistemas de principio a fin: desde el PLC y el SCADA de una
       <img src="https://img.shields.io/badge/Klipper-1A1A1A?style=flat-square" alt="Klipper">
       <img src="https://img.shields.io/badge/Moonraker-2B2B2B?style=flat-square" alt="Moonraker">
       <img src="https://img.shields.io/badge/Mainsail-C94A3B?style=flat-square" alt="Mainsail">
-      <img src="https://img.shields.io/badge/OctoPrint-13AB48?style=flat-square&logo=octoprint&logoColor=white" alt="OctoPrint">
       <img src="https://img.shields.io/badge/OrcaSlicer-00A3E0?style=flat-square" alt="OrcaSlicer">
     </td>
   </tr>
@@ -69,7 +68,7 @@ Diseño y automatizo sistemas de principio a fin: desde el PLC y el SCADA de una
   <tr>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/joseto1298/Klipper-PLR-Resume">Klipper PLR Resume</a></h3>
-      <p align="center"><a href="https://github.com/joseto1298/Klipper-PLR-Resume/stargazers"><img src="https://img.shields.io/github/stars/joseto1298/Klipper-PLR-Resume?style=flat-square&label=stars&color=e3b341" alt="Klipper PLR Resume stars"></a></p>
+      <p align="center"><a href="https://github.com/joseto1298/Klipper-PLR-Resume"><img src="https://img.shields.io/github/stars/joseto1298/Klipper-PLR-Resume?style=flat-square&label=stars&color=e3b341" alt="Klipper PLR Resume stars"></a></p>
       <p>Recuperación automática y manual de impresiones interrumpidas en Klipper. Macros y un script que re-cortan el G-code desde las últimas coordenadas guardadas y reanudan el trabajo vía Moonraker.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -79,7 +78,7 @@ Diseño y automatizo sistemas de principio a fin: desde el PLC y el SCADA de una
     </td>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/joseto1298/PID-Nivel-Tanque-S7-1500-FactoryIO">PID Nivel Tanque S7-1500</a></h3>
-      <p align="center"><a href="https://github.com/joseto1298/PID-Nivel-Tanque-S7-1500-FactoryIO/stargazers"><img src="https://img.shields.io/github/stars/joseto1298/PID-Nivel-Tanque-S7-1500-FactoryIO?style=flat-square&label=stars&color=e3b341" alt="PID Nivel Tanque stars"></a></p>
+      <p align="center"><a href="https://github.com/joseto1298/PID-Nivel-Tanque-S7-1500-FactoryIO"><img src="https://img.shields.io/github/stars/joseto1298/PID-Nivel-Tanque-S7-1500-FactoryIO?style=flat-square&label=stars&color=e3b341" alt="PID Nivel Tanque stars"></a></p>
       <p>Control PID de nivel para un tanque de agua sobre Siemens S7-1500, con la planta simulada en Factory I/O y la lógica documentada paso a paso en TIA Portal.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Siemens%20S7--1500-009999?style=flat-square&logo=siemens&logoColor=white" alt="Siemens S7-1500">
@@ -91,7 +90,7 @@ Diseño y automatizo sistemas de principio a fin: desde el PLC y el SCADA de una
   <tr>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/joseto1298/Integrating-Spoolman-inventory-into-Odoo">Spoolman en Odoo</a></h3>
-      <p align="center"><a href="https://github.com/joseto1298/Integrating-Spoolman-inventory-into-Odoo/stargazers"><img src="https://img.shields.io/github/stars/joseto1298/Integrating-Spoolman-inventory-into-Odoo?style=flat-square&label=stars&color=e3b341" alt="Spoolman en Odoo stars"></a></p>
+      <p align="center"><a href="https://github.com/joseto1298/Integrating-Spoolman-inventory-into-Odoo"><img src="https://img.shields.io/github/stars/joseto1298/Integrating-Spoolman-inventory-into-Odoo?style=flat-square&label=stars&color=e3b341" alt="Spoolman en Odoo stars"></a></p>
       <p>Módulo de Odoo que sincroniza el inventario de productos con Spoolman, para que los filamentos que entran y salen de fábrica cuadren en un solo sitio.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -101,7 +100,7 @@ Diseño y automatizo sistemas de principio a fin: desde el PLC y el SCADA de una
     </td>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/joseto1298/klipper_spool_tracker">Klipper Spool Tracker</a></h3>
-      <p align="center"><a href="https://github.com/joseto1298/klipper_spool_tracker/stargazers"><img src="https://img.shields.io/github/stars/joseto1298/klipper_spool_tracker?style=flat-square&label=stars&color=e3b341" alt="Klipper Spool Tracker stars"></a></p>
+      <p align="center"><a href="https://github.com/joseto1298/klipper_spool_tracker"><img src="https://img.shields.io/github/stars/joseto1298/klipper_spool_tracker?style=flat-square&label=stars&color=e3b341" alt="Klipper Spool Tracker stars"></a></p>
       <p>Mide el filamento consumido en Klipper escuchando el WebSocket de Moonraker. Persiste en SQLite con checkpoint cada 30 segundos, resiste cambios de bobina a mitad de impresión y expone una API HTTP ligera.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -137,7 +136,7 @@ Diseño y automatizo sistemas de principio a fin: desde el PLC y el SCADA de una
 
 ## Contacto
 
-La forma más rápida de llegar a mí es por [email](mailto:jtomas1298@gmail.com). También estoy en [LinkedIn](https://www.linkedin.com/in/-josetomas) y dejo lo que voy construyendo en mi [portfolio](https://joseto1298.github.io/).
+Puedes escribirme por [LinkedIn](https://www.linkedin.com/in/-josetomas) y ver lo que voy construyendo en mi [portfolio](https://joseto1298.github.io/).
 
 ---
 
