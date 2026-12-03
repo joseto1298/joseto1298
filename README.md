@@ -113,23 +113,6 @@ Diseño y automatizo sistemas de principio a fin: desde el PLC y el SCADA de una
 
 </div>
 
-## Estadísticas de GitHub
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg">
-    <img src="profile-summary-card-output/github/0-profile-details.svg" alt="Profile details" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg">
-    <img src="profile-summary-card-output/github/3-stats.svg" alt="Stats" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg">
-    <img src="profile-summary-card-output/github/1-repos-per-language.svg" alt="Repos per language" width="49%">
-  </picture>
-</div>
-
 ## Contacto
 
 Puedes escribirme por [LinkedIn](https://www.linkedin.com/in/-josetomas) y ver lo que voy construyendo en mi [portfolio](https://joseto1298.github.io/).
